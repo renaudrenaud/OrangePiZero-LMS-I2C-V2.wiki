@@ -1,1 +1,1 @@
-Home(https://github.com/renaudrenaud/OrangePiZero-LMS-I2C-V2/wiki)
+[Home](https://github.com/renaudrenaud/OrangePiZero-LMS-I2C-V2/wiki)
