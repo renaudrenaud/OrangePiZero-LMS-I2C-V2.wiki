@@ -1,8 +1,10 @@
 ## Armbian
 
-We want to use Armbian because this is the best system for a lot of SBC by far and especially for the Orange Pi Zero. To do this:
+We want to use [Armbian](https://www.armbian.com/download/?tx_maker=xunlong) because this is the best system for a lot of SBC by far and especially for the Orange Pi Zero. To do this:
 * Go to the armbian website and grab the Armbian Debian Stretch.
 * Use Etcher to write the SDCard
 
 **Note** You can find some the [documentation here](https://docs.armbian.com/User-Guide_Getting-Started/)
+
+
 
