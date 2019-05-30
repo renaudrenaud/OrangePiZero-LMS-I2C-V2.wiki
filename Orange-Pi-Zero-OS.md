@@ -6,5 +6,11 @@ We want to use [Armbian](https://www.armbian.com/download/?tx_maker=xunlong) bec
 
 **Note** You can find some the [documentation here](https://docs.armbian.com/User-Guide_Getting-Started/)
 
+When you boot, the system ask you to create a user: as we do with a Raspberry, the new user will be "pi"...
+
+Then:
+* sudo apt-get update
+* sudo apt-get upgrade
+
 
 
